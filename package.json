@@ -22,7 +22,7 @@
     "autoprefixer": "10.6.1",
     "clsx": "2.1.1",
     "framer-motion": "12.43.0",
-    "human-id": "4.2.1",
+    "human-id": "4.2.2",
     "postcss": "8.5.28",
     "prettier": "3.9.9",
     "react": "19.3.0",
