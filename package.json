@@ -53,7 +53,7 @@
     "@vitest/coverage-v8": "4.1.12",
     "concurrently": "10.1.0",
     "happy-dom": "13.6.2",
-    "knip": "6.39.0",
+    "knip": "6.59.0",
     "prettier-plugin-tailwindcss": "0.8.1",
     "rollup-plugin-visualizer": "7.1.1",
     "typescript": "6.0.3",
