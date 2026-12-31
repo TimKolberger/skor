@@ -57,7 +57,7 @@
     "prettier-plugin-tailwindcss": "0.8.1",
     "rollup-plugin-visualizer": "7.3.0",
     "typescript": "6.0.3",
-    "vite": "7.3.8",
+    "vite": "8.4.6",
     "vitest": "4.1.12",
     "workbox-window": "7.4.1"
   },
