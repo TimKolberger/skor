@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@fontsource/source-code-pro':
-        specifier: 5.3.2
-        version: 5.3.2
+        specifier: 6.0.3
+        version: 6.0.3
       '@radix-ui/react-dropdown-menu':
         specifier: 2.3.3
         version: 2.3.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -842,8 +842,8 @@ packages:
   '@floating-ui/utils@0.2.10':
     resolution: {integrity: sha512-aGTxbpbg8/b5JfU1HXSrbH3wXZuLPJcNEcZQFMxLs3oSzgtVu6nFPkbbGGUvBcUjKV2YyB9Wxxabo+HEH9tcRQ==}
 
-  '@fontsource/source-code-pro@5.3.2':
-    resolution: {integrity: sha512-pQX3lBJMQ+GXkMUy3zuRX5y4TUdeugcSqK6zsAJ3uEP2n54MArqx/S9f1y5JEzmfrm7kZWUQpQrfVWAoxr6ksA==}
+  '@fontsource/source-code-pro@6.0.3':
+    resolution: {integrity: sha512-2alhqfNbmG0I27xx/i5n5ktO6cchqPl5dqdj2WE5g17jaS5e+DqelkAjjwUJ++vvn+ZSERnruG5Ak9NicFOyJg==}
 
   '@isaacs/balanced-match@4.0.1':
     resolution: {integrity: sha512-yzMTt9lEb8Gv7zRioUilSglI0c0smZ9k5D65677DLWLtWJaXIS3CqcGyUFByYKlnUj6TkjLVs54fBl6+TiGQDQ==}
@@ -4663,7 +4663,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.10': {}
 
-  '@fontsource/source-code-pro@5.3.2': {}
+  '@fontsource/source-code-pro@6.0.3': {}
 
   '@isaacs/balanced-match@4.0.1': {}
 
